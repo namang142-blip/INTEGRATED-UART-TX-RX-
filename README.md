@@ -83,5 +83,4 @@ Each test prints PASS or FAIL with the received value and error flags.
 - Separate TX and RX configuration
 - Error-injection tests and hardware validation on an FPGA board
 
-## License
-MIT (add a `LICENSE` file if you want to publish under this license).
+
